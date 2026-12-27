@@ -1,0 +1,187 @@
+{
+  "city": "Ghee Town",
+  "starting_area": "Bhidu Naka",
+  "total_assets": 20,
+  "assets": [
+    {
+      "file": "shop_signs/raju_denting_painting.png",
+      "title": "Raju Denting & Painting",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Bhidu Naka",
+      "placement_hint": "Garage / mechanic shop fascia & shutter header"
+    },
+    {
+      "file": "shop_signs/baba_cutting_chai.png",
+      "title": "Baba Cutting Chai",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Bhidu Naka",
+      "placement_hint": "Corner tapri / tea stall roof board (starter hood)"
+    },
+    {
+      "file": "shop_signs/ghapla_electronics.png",
+      "title": "Ghapla Electronics",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Ghapla Bazaar",
+      "placement_hint": "Market stall vinyl flex banner above electronics shop"
+    },
+    {
+      "file": "shop_signs/sheru_tyre_puncture.png",
+      "title": "Sheru Tyre & Puncture",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Puncture Tekdi",
+      "placement_hint": "Roadside tyre/puncture shed metal board"
+    },
+    {
+      "file": "shop_signs/chacha_paan_palace.png",
+      "title": "Chacha Paan Palace",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Maamu Naka",
+      "placement_hint": "Paan kiosk fascia near police chowki crossroads"
+    },
+    {
+      "file": "shop_signs/jugaad_medical.png",
+      "title": "Jugaad Medical",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Meter-Down Chowk",
+      "placement_hint": "24-hour chemist / pharmacy awning signboard"
+    },
+    {
+      "file": "shop_signs/laxmi_kirana_store.png",
+      "title": "Laxmi Kirana Store",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Bhasad Pada",
+      "placement_hint": "Neighborhood grocery / kirana storefront header"
+    },
+    {
+      "file": "shop_signs/dedh_shana_auto_parts.png",
+      "title": "Dedh-Shana Auto Parts",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Dedh-Shana Naka",
+      "placement_hint": "Auto-parts scrap/spares shop metal hoarding"
+    },
+    {
+      "file": "shop_signs/sharma_xerox_cyber.png",
+      "title": "Sharma Xerox & Cyber",
+      "category": "shop_sign",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Setting Naka",
+      "placement_hint": "Photocopy/cyber cafe vinyl flex banner"
+    },
+    {
+      "file": "shop_posters/hero_gents_parlour.png",
+      "title": "Hero Gents Parlour",
+      "category": "shop_poster",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Fukat Naka",
+      "placement_hint": "Wall poster outside barber shop / corner pillar"
+    },
+    {
+      "file": "shop_posters/shetty_vada_pav.png",
+      "title": "Shetty Vada Pav",
+      "category": "shop_poster",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Dabba Junction",
+      "placement_hint": "Wall poster beside street-food cart / snack shop"
+    },
+    {
+      "file": "shop_posters/masterji_tailors.png",
+      "title": "Masterji Tailors",
+      "category": "shop_poster",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Chirkut Gully",
+      "placement_hint": "Wall/shutter poster inside narrow auto-rickshaw lane"
+    },
+    {
+      "file": "shop_posters/raapchik_juice_centre.png",
+      "title": "Raapchik Juice Centre",
+      "category": "shop_poster",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Raapchik Seaface",
+      "placement_hint": "Seafront juice stall side wall / metal tin panel"
+    },
+    {
+      "file": "movie_posters/game_baj_gaya.png",
+      "title": "Game Baj Gaya (Movie)",
+      "category": "movie_poster",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Citywide / Jhol Gully",
+      "placement_hint": "Theatre walls, flyover pillars, alley wheatpaste strips"
+    },
+    {
+      "file": "movie_posters/fielding_set.png",
+      "title": "Fielding Set (Movie)",
+      "category": "movie_poster",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Peti Bunder / Citywide",
+      "placement_hint": "Cinema wall, under-flyover pillars, dockyard walls"
+    },
+    {
+      "file": "political_banners/djd_desh_jugaad_dal.png",
+      "title": "DJD - Desh Jugaad Dal",
+      "category": "political",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Bhidu Naka / Citywide",
+      "placement_hint": "Compound walls, streetlight posts, junction dividers"
+    },
+    {
+      "file": "political_banners/djp_dhol_janata_party.png",
+      "title": "DJP - Dhol Janata Party",
+      "category": "political",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Citywide / Chowks",
+      "placement_hint": "Junction arches, overpass railings, shop roofs"
+    },
+    {
+      "file": "billboards_and_street_signs/kadak_thunder_soda_billboard.png",
+      "title": "Kadak Thunder Soda",
+      "category": "billboard",
+      "aspect_ratio": "16:9",
+      "resolution": "1344x756",
+      "primary_district": "Rikama Ring Road / Flyovers",
+      "placement_hint": "Large highway/rooftop sheet-metal billboard"
+    },
+    {
+      "file": "billboards_and_street_signs/heavy_driver_driving_school.png",
+      "title": "Heavy Driver Driving School",
+      "category": "wall_poster",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Jhol Gully / Citywide",
+      "placement_hint": "Boundary walls, bus stops, concrete dividers"
+    },
+    {
+      "file": "billboards_and_street_signs/no_parking_municipal_sign.png",
+      "title": "No Parking (Ghee Town Municipal Corp.)",
+      "category": "street_sign",
+      "aspect_ratio": "3:4",
+      "resolution": "864x1152",
+      "primary_district": "Challan Chowk / Citywide",
+      "placement_hint": "Curbside poles, no-entry lanes, compound gates"
+    }
+  ]
+}
