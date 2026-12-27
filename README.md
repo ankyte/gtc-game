@@ -4,6 +4,22 @@ An open-world crime and driving game built in Unity (URP), set in **Ghee Town** 
 
 ---
 
+## Download & Play (No Unity Required)
+
+Grab the latest standalone build from **[GitHub Releases](https://github.com/ankyte/gtc-game/releases/latest)**:
+
+- **macOS (Apple Silicon `.app`):** [GheeTownChronicles-macOS.zip](https://github.com/ankyte/gtc-game/releases/latest/download/GheeTownChronicles-macOS.zip)
+  - Unzip, then remove macOS quarantine on first launch (unsigned app):
+    ```bash
+    xattr -cr "Ghee Town Chronicles GTC.app"
+    ```
+  - Double-click `Ghee Town Chronicles GTC.app` to play.
+- **Windows (64-bit `.exe`):** [GheeTownChronicles-Windows.zip](https://github.com/ankyte/gtc-game/releases/latest/download/GheeTownChronicles-Windows.zip)
+  - Extract the zip folder and run `Ghee Town Chronicles GTC.exe` (keep the `_Data` folder and DLLs alongside the `.exe`).
+  - If Windows SmartScreen appears, click **More info → Run anyway**.
+
+---
+
 ## Quick Start (Clone & Play in Unity)
 
 ### Requirements
