@@ -1,0 +1,3454 @@
+{
+ "Hero": {
+  "kind": "person",
+  "src": "hero_ch08/Ch08_nonPBR.fbx",
+  "role": "player",
+  "tris": 30000,
+  "mats": {
+   "Ch08_hair": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "Hoodie": {
+  "kind": "person",
+  "src": "indian-man/source/model.fbx",
+  "tris": 18000
+ },
+ "Gangster": {
+  "kind": "person",
+  "src": "indian-gangster/source/indian man shaven head.fbx"
+ },
+ "Saree": {
+  "kind": "person",
+  "src": "indian-woman-in-saree/source/Catwalk Idle.fbx",
+  "female": true,
+  "stride": 0.5,
+  "mats": {
+   "haircut": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "Kurta": {
+  "kind": "person",
+  "src": "indian-man-in-kurta-2/source/indian man in kurta (2)_x/avatar/model.fbx",
+  "stride": 0.85,
+  "mats": {
+   "haircut": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "Police": {
+  "kind": "person",
+  "src": "indian-police-man/source/Indian_Police_Man_x/Indian_Police_Man.Fbx",
+  "drop": "Teeth|Eyelash|Cornea|Tongue|TearLine|EyeOcclusion|glass_|Scene.001",
+  "mats": {
+   "pants_Pbr": {
+    "col": [
+     0.74,
+     0.66,
+     0.52
+    ]
+   },
+   "Soccer_Shoes": {
+    "col": [
+     0.24,
+     0.12,
+     0.07
+    ]
+   }
+  },
+  "dropmat": "Std_Skin_(Body|Leg)"
+ },
+ "Farmer": {
+  "kind": "person",
+  "src": "indian-farmer/source/Kisan.fbx",
+  "donor": "indian-man-in-kurta-2/source/indian man in kurta (2)_x/avatar/model.fbx",
+  "drop": "^Mesh|Inner Mouth|Retopo",
+  "mats": {
+   "Eye": {
+    "col": [
+     0.2,
+     0.13,
+     0.1
+    ]
+   },
+   "Iris": {
+    "col": [
+     0.1,
+     0.06,
+     0.05
+    ]
+   }
+  }
+ },
+ "Scan": {
+  "kind": "person",
+  "src": "person/source/model.zip_x/model_mesh.obj",
+  "donor": "standing-man/source/standing man_x/standing man.fbx",
+  "armAngle": 12,
+  "elbowAngle": 6,
+  "elbowFwd": -0.15,
+  "stiffArms": true
+ },
+ "Pattern": {
+  "kind": "person",
+  "src": "indian-man-in-pattern-shirt/source/indian man in pattern shirt.fbx"
+ },
+ "Suit": {
+  "kind": "person",
+  "src": "indian-man-in-suit/source/Male Standing Pose.fbx"
+ },
+ "Polo": {
+  "kind": "person",
+  "src": "indian-man-punching-bag/source/Punching Bag.fbx"
+ },
+ "Striped": {
+  "kind": "person",
+  "src": "indian-overweight-man-striped-shirt/source/indian overweight man striped shirt.fbx"
+ },
+ "Teen": {
+  "kind": "person",
+  "src": "indian-teenager/source/indian teenager.fbx"
+ },
+ "Student": {
+  "kind": "person",
+  "src": "indian-teenager-woman-in-hoodie/source/indian woman , hoodie.fbx",
+  "female": true,
+  "mats": {
+   "haircut": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "Modern": {
+  "kind": "person",
+  "src": "modern-indian-woman/source/Standing Idle.fbx",
+  "female": true,
+  "mats": {
+   "haircut": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "Shorts": {
+  "kind": "person",
+  "src": "indian-teen-in-shorts-female/source/indian teen in shorts, female.fbx",
+  "female": true,
+  "mats": {
+   "haircut": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "Guard": {
+  "kind": "person",
+  "src": "indian-police-cop-3d-model-rigged/source/police.fbx"
+ },
+ "Tshirt": {
+  "kind": "person",
+  "src": "standing-man/source/standing man_x/standing man.fbx"
+ },
+ "Officer": {
+  "kind": "person",
+  "src": "indian-ipsofficer/source/model.glb",
+  "donor": "standing-man/source/standing man_x/standing man.fbx",
+  "armAngle": 14,
+  "elbowAngle": 8,
+  "elbowFwd": -0.1,
+  "stiffArms": true
+ },
+ "Alto": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Alto",
+  "src": "2020-maruti-suzuki-alto-800/source/alto_x/alto/alto.fbx",
+  "length": 3.43,
+  "turn": 180,
+  "wheel": "^wheel(\\.00\\d)?$",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   }
+  },
+  "lamps": 0.62,
+  "wheeltris": 2400,
+  "badges": [
+   [
+    "front",
+    -0.066,
+    0.62,
+    0.066,
+    0.77
+   ],
+   [
+    "back",
+    -0.465,
+    0.866,
+    -0.306,
+    0.921
+   ],
+   [
+    "back",
+    -0.049,
+    0.836,
+    0.05,
+    0.921
+   ]
+  ],
+  "caps": [
+   [
+    "front",
+    0,
+    0.7,
+    0.068,
+    0.056,
+    [
+     0.07,
+     0.07,
+     0.075
+    ]
+   ]
+  ],
+  "hubs": [
+   0.036,
+   [
+    0.56,
+    0.57,
+    0.58
+   ]
+  ]
+ },
+ "Tiago": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Tiago",
+  "src": "tata-tiago/source/tiago_x/tiago/tiago.fbx",
+  "length": 3.77,
+  "turn": 180,
+  "wheel": "^wheel_",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   }
+  },
+  "lamps": 0.62,
+  "wheeltris": 2400,
+  "badges": [
+   [
+    "front",
+    -0.089,
+    0.69,
+    0.07,
+    0.801
+   ],
+   [
+    "back",
+    -0.068,
+    0.956,
+    0.074,
+    1.054
+   ],
+   [
+    "back",
+    -0.098,
+    0.87,
+    0.112,
+    0.93
+   ]
+  ],
+  "hubs": [
+   0.031,
+   [
+    0.09,
+    0.09,
+    0.095
+   ]
+  ]
+ },
+ "Maruti": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Taxi",
+  "src": "maruti-800-ac/source/Maruti 800 AC_x/Maruti 800 AC/Maruti 800 AC.fbx",
+  "length": 3.34,
+  "turn": 180,
+  "drop": "^Plane",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   },
+   "TaxiRoof": {
+    "sub": "Roof"
+   }
+  },
+  "lamps": 0.62,
+  "wheeltris": 2400,
+  "wheelsFrom": "Alto",
+  "roofpaint": {
+   "mat": "primary",
+   "above": 0.93
+  },
+  "wheel": "^rim_rf",
+  "badges": [
+   [
+    "front",
+    -0.056,
+    0.561,
+    0.051,
+    0.656
+   ],
+   [
+    "back",
+    -0.433,
+    0.823,
+    -0.266,
+    0.891
+   ],
+   [
+    "back",
+    0.291,
+    0.823,
+    0.463,
+    0.891
+   ]
+  ]
+ },
+ "Brezza": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Brezza",
+  "src": "2022-maruti-suzuki-vitara-brezza/source/brezza_x/brezza/brezza.fbx",
+  "length": 3.99,
+  "wheel": "^rim|^tyre|^tire",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   }
+  },
+  "lamps": 0.62,
+  "wheeltris": 2400,
+  "limit": 100,
+  "turn": 180,
+  "badges": [
+   [
+    "front",
+    -0.081,
+    0.795,
+    0.081,
+    0.957
+   ],
+   [
+    "back",
+    -0.063,
+    1.123,
+    0.055,
+    1.206
+   ],
+   [
+    "back",
+    -0.286,
+    1.04,
+    0.282,
+    1.11
+   ],
+   [
+    "back",
+    0.474,
+    0.83,
+    0.635,
+    0.887
+   ]
+  ],
+  "caps": [
+   [
+    "front",
+    0,
+    0.876,
+    0.076,
+    0.072,
+    [
+     0.07,
+     0.07,
+     0.075
+    ]
+   ]
+  ],
+  "hubs": [
+   0.032,
+   [
+    0.09,
+    0.09,
+    0.095
+   ]
+  ]
+ },
+ "Nano": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Nano",
+  "src": "tata-nano/source/Tata_nano.blend",
+  "length": 3.1,
+  "turn": 90,
+  "mats": {
+   "carpaint": {
+    "sub": "Paint"
+   }
+  },
+  "lamps": 0.62,
+  "wheeltris": 2400,
+  "wheelmat": "^pneu",
+  "badges": [
+   [
+    "front",
+    -0.063,
+    0.745,
+    0.063,
+    0.827
+   ],
+   [
+    "back",
+    -0.069,
+    1.073,
+    0.067,
+    1.169
+   ]
+  ],
+  "hubs": [
+   0.052,
+   [
+    0.17,
+    0.18,
+    0.19
+   ]
+  ]
+ },
+ "Sonata": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Sonata",
+  "src": "2006-hyundai-sonata/source/2006 Hyundai Sonata.glb",
+  "length": 4.8,
+  "wheel": "wheel",
+  "lamps": 0.62,
+  "wheeltris": 2400,
+  "badges": [
+   [
+    "front",
+    -0.107,
+    0.602,
+    0.107,
+    0.729
+   ],
+   [
+    "back",
+    -0.102,
+    0.969,
+    0.097,
+    1.078
+   ],
+   [
+    "back",
+    -0.614,
+    1.001,
+    -0.41,
+    1.064
+   ],
+   [
+    "back",
+    0.397,
+    0.996,
+    0.632,
+    1.064
+   ],
+   [
+    "back",
+    0.456,
+    0.706,
+    0.555,
+    0.761
+   ]
+  ],
+  "caps": [
+   [
+    "front",
+    0,
+    0.667,
+    0.098,
+    0.05,
+    [
+     0.07,
+     0.07,
+     0.075
+    ]
+   ]
+  ]
+ },
+ "Rickshaw": {
+  "kind": "vehicle",
+  "hollow": false,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Auto rickshaw",
+  "src": "autorikshaw-indian-tuk-tuk/source/Autorikshaw FBX.fbx",
+  "length": 2.8,
+  "turn": 180,
+  "atlas": 2048,
+  "tile": 2048,
+  "blacken": true,
+  "wheelcut": [
+   [
+    0.0,
+    -1.061,
+    0.186,
+    0.202,
+    0.148
+   ],
+   [
+    0.53,
+    0.682,
+    0.192,
+    0.208,
+    0.255
+   ],
+   [
+    -0.53,
+    0.682,
+    0.192,
+    0.208,
+    0.255
+   ]
+  ]
+ },
+ "Ducati": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Sports bike",
+  "src": "sports-bike/source/Ducati bike_x/Ducati bike/Bike.FBX",
+  "length": 2.06,
+  "two": true,
+  "axles": [
+   -0.72,
+   0.7
+  ],
+  "axleR": 0.3,
+  "mats": {
+   "carpaint_red|paintRed$": {
+    "sub": "Paint"
+   }
+  }
+ },
+ "Lightning": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Electric bike",
+  "src": "lightning-ls-218/source/sl218.fbx",
+  "length": 2.1,
+  "two": true,
+  "wheel": "^Wheel_",
+  "drop": "motion|glows|license"
+ },
+ "Thela": {
+  "kind": "prop",
+  "src": "thela-street-food-stall/source/thela.blend",
+  "tall": 2.15,
+  "tris": 9000,
+  "tris1": 1800,
+  "mats": {
+   "masala": {
+    "img": "masala-darbar-1024x273.jpeg",
+    "size": 512
+   }
+  },
+  "turn": 90,
+  "drop": "^Aluminum teapot$"
+ },
+ "Panipuri": {
+  "kind": "prop",
+  "src": "panipuri-cart-indian-appetizers/source/food vendor cart.fbx",
+  "tris": 14000,
+  "tris1": 2500,
+  "atlas": 2048,
+  "tile": 2048,
+  "mats": {
+   "van": {
+    "img": "food_cart2.png"
+   }
+  },
+  "turn": 90,
+  "tall": 1.45
+ },
+ "Paan": {
+  "kind": "prop",
+  "src": "indian-street-shop/source/paanshop_x/pan.obj",
+  "tall": 2.5,
+  "mats": {
+   ".": {
+    "img": "Material_Base_Color.png",
+    "nrm": "Material_Normal.png",
+    "size": 1024,
+    "two": true
+   }
+  },
+  "atlas": 2048,
+  "turn": -90
+ },
+ "PostBox": {
+  "kind": "prop",
+  "src": "indian-post-box-old-free/source/PostBoxFull001.fbx",
+  "tall": 1.6,
+  "tris1": 400,
+  "mats": {
+   ".": {
+    "img": "Postbox_FullBody_albedo.jpg",
+    "nrm": "Postbox_FullBody_normal.png"
+   }
+  }
+ },
+ "Cycle": {
+  "kind": "prop",
+  "src": "cycle-bike-lowpoly/source/cycle.fbx",
+  "length": 1.85,
+  "tris": 5000,
+  "tris1": 700,
+  "mats": {
+   ".": {
+    "img": "cycle.png"
+   }
+  }
+ },
+ "TreeA": {
+  "kind": "prop",
+  "src": "tree-low-poly-lowpoly/source/Tree 1 and 2.fbx",
+  "tall": 9,
+  "only": "Tree 1",
+  "tris": 2000,
+  "tris1": 2000,
+  "mats": {
+   ".": {
+    "img": "Tree.png",
+    "sub": "Leaf",
+    "size": 1024
+   }
+  }
+ },
+ "TreeB": {
+  "kind": "prop",
+  "src": "tree-low-poly-lowpoly/source/Tree 1 and 2.fbx",
+  "tall": 8,
+  "only": "Tree 2",
+  "tris": 2000,
+  "tris1": 2000,
+  "mats": {
+   ".": {
+    "img": "Tree.png",
+    "sub": "Leaf",
+    "size": 1024
+   }
+  }
+ },
+ "TankHouse": {
+  "kind": "prop",
+  "src": "indian-house-with-tank/source/Warehouse_with_Water__0617193035_texture_fbx_x/Warehouse_with_Water__0617193035_texture_fbx/Warehouse_with_Water__0617193035_texture.fbx",
+  "tall": 8.6,
+  "tris": 5000,
+  "tris1": 2400,
+  "atlas": 2048,
+  "tile": 2048,
+  "mats": {
+   ".": {
+    "img": "texture_0.png"
+   }
+  },
+  "smooth": 25
+ },
+ "Bus": {
+  "kind": "vehicle",
+  "src": "indian-blue-bus/source/KeralaBus_por_enhanced_v6.glb",
+  "label": "Bus",
+  "length": 8.8,
+  "wheel": "^Wheel_",
+  "drop": "_Interior$|^SteeringWheel",
+  "dropmat": "Decal_none",
+  "tris": 26000,
+  "tris1": 4200,
+  "wheeltris": 1500,
+  "atlas": 2048,
+  "mats": {
+   "Mirror_Glass": {
+    "sub": "Metal",
+    "col": [
+     0.6,
+     0.63,
+     0.66
+    ]
+   },
+   "Glass_": {
+    "sub": "Glass"
+   }
+  }
+ },
+ "Truck": {
+  "kind": "vehicle",
+  "src": "indian-truck/source/truck_01_x/truck_01.obj",
+  "label": "Truck",
+  "length": 9.5,
+  "wheelcut": [
+   [
+    -1.306,
+    -1.815,
+    0.488,
+    0.5,
+    0.17
+   ],
+   [
+    1.306,
+    -1.815,
+    0.488,
+    0.5,
+    0.17
+   ],
+   [
+    -1.306,
+    -3.457,
+    0.488,
+    0.5,
+    0.17
+   ],
+   [
+    1.306,
+    -3.457,
+    0.488,
+    0.5,
+    0.17
+   ],
+   [
+    -1.16,
+    0.628,
+    0.488,
+    0.5,
+    0.32
+   ],
+   [
+    1.16,
+    0.628,
+    0.488,
+    0.5,
+    0.32
+   ],
+   [
+    -1.16,
+    1.694,
+    0.488,
+    0.5,
+    0.32
+   ],
+   [
+    1.16,
+    1.694,
+    0.488,
+    0.5,
+    0.32
+   ],
+   [
+    -1.16,
+    2.799,
+    0.488,
+    0.5,
+    0.32
+   ],
+   [
+    1.16,
+    2.799,
+    0.488,
+    0.5,
+    0.32
+   ]
+  ],
+  "tris": 24000,
+  "tris1": 4200,
+  "wheeltris": 900,
+  "atlas": 4096,
+  "mats": {
+   "^aiStandardSurface1SG": {
+    "img": "wheels_aiStandardSurface1SG_BaseColor.png",
+    "size": 512
+   },
+   "^aiStandardSurface2SG": {
+    "img": "wheels_aiStandardSurface2SG_BaseColor.png",
+    "size": 256
+   },
+   "^aiStandardSurface5SG": {
+    "img": "engine_dipper_diesel_rubber_dipper_BaseCol.png",
+    "size": 256
+   },
+   "^aiStandardSurface6SG": {
+    "img": "roof_and_logo_roof_BaseColor.png",
+    "size": 512
+   },
+   "^aiStandardSurface7SG": {
+    "img": "roof_and_logo_roof_2_BaseColor.png",
+    "size": 512
+   },
+   "^aiStandardSurface8SG": {
+    "img": "mirror_handle_bonnet_mirror_window_BaseCol.png",
+    "size": 512
+   },
+   "^aiStandardSurface9SG": {
+    "img": "mirror_handle_bonnet_bonnet_BaseColor.png",
+    "size": 1024,
+    "patch": [
+     [
+      0.65828,
+      0.04219,
+      0.8,
+      0.10359,
+      0.64141,
+      0.65781,
+      0.01
+     ],
+     [
+      0,
+      0.525,
+      0.10453,
+      0.58453,
+      0.10664,
+      0.14062,
+      0.02
+     ]
+    ]
+   },
+   "^aiStandardSurface10SG": {
+    "img": "mirror_handle_bonnet_kundi_BaseColor.png",
+    "size": 256
+   },
+   "^aiStandardSurface11SG": {
+    "img": "roof_and_logo_logo_BaseColor.png",
+    "size": 512
+   },
+   "^aiStandardSurface12SG": {
+    "img": "mirror_handle_bonnet_mirror_BaseColor.png",
+    "size": 256
+   },
+   "^aiStandardSurface13SG": {
+    "img": "mirror_handle_bonnet_main_body_BaseColor.png",
+    "size": 1024
+   },
+   "^aiStandardSurface14SG": {
+    "img": "mirror_handle_bonnet_wooden_BaseColor.png",
+    "size": 512
+   },
+   "^aiStandardSurface15SG": {
+    "img": "mirror_handle_bonnet_patiya_BaseColor.png",
+    "size": 512
+   },
+   "^aiStandardSurface16SG": {
+    "img": "engine_dipper_diesel_rubber_engine_BaseCol.png",
+    "size": 256
+   },
+   "^aiStandardSurface17SG": {
+    "img": "engine_dipper_diesel_rubber_diesel_BaseCol.png",
+    "size": 256
+   },
+   "^aiStandardSurface18SG": {
+    "img": "engine_dipper_diesel_rubber_rubber_BaseCol.png",
+    "size": 256
+   },
+   "^aiStandardSurface3SG": {
+    "col": [
+     0.5,
+     0.5,
+     0.52
+    ]
+   },
+   "^aiStandardSurface4SG": {
+    "col": [
+     0.1,
+     0.1,
+     0.11
+    ]
+   }
+  },
+  "badges": [
+   [
+    "front",
+    -0.22,
+    1.49,
+    0.22,
+    1.84
+   ],
+   [
+    "front",
+    -0.24,
+    1.92,
+    0.24,
+    2.06
+   ]
+  ]
+ },
+ "HomeInside": {
+  "kind": "prop",
+  "src": "wip-interior-environment-farm-house/source/Indoors.fbx",
+  "label": "Home",
+  "prep": "home.py",
+  "scale": 1,
+  "tris": 60000,
+  "tris1": 300,
+  "atlas": 4096,
+  "tile": 1024,
+  "smooth": 40,
+  "weld": 0.0002
+ },
+ "Pistol": {
+  "kind": "prop",
+  "prep": "guns.py",
+  "scale": 1,
+  "tris": 9000,
+  "tris1": 700,
+  "atlas": 256,
+  "smooth": 32,
+  "weld": 5e-05,
+  "label": "Pistol"
+ },
+ "Smg": {
+  "kind": "prop",
+  "prep": "guns.py",
+  "scale": 1,
+  "tris": 9000,
+  "tris1": 700,
+  "atlas": 256,
+  "smooth": 32,
+  "weld": 5e-05,
+  "label": "SMG"
+ },
+ "Shotgun": {
+  "kind": "prop",
+  "prep": "guns.py",
+  "scale": 1,
+  "tris": 9000,
+  "tris1": 700,
+  "atlas": 256,
+  "smooth": 32,
+  "weld": 5e-05,
+  "label": "Shotgun"
+ },
+ "Rifle": {
+  "kind": "prop",
+  "prep": "guns.py",
+  "scale": 1,
+  "tris": 9000,
+  "tris1": 700,
+  "atlas": 256,
+  "smooth": 32,
+  "weld": 5e-05,
+  "label": "Rifle"
+ },
+ "Bat": {
+  "kind": "prop",
+  "prep": "guns.py",
+  "scale": 1,
+  "tris": 9000,
+  "tris1": 700,
+  "atlas": 256,
+  "smooth": 32,
+  "weld": 5e-05,
+  "label": "Cricket bat"
+ },
+ "Lathi": {
+  "kind": "prop",
+  "prep": "guns.py",
+  "scale": 1,
+  "tris": 9000,
+  "tris1": 700,
+  "atlas": 256,
+  "smooth": 32,
+  "weld": 5e-05,
+  "label": "Lathi"
+ },
+ "PoliceCar": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 17000,
+  "tris1": 2800,
+  "wheeltris": 1500,
+  "label": "Police jeep",
+  "src": "bolero/source/in/BoleroToolbag.fbx",
+  "length": 4.2,
+  "wheel": "^(Rim0|Tyre0)",
+  "lamps": 0,
+  "atlas": 2048,
+  "prep": "bolero.py",
+  "mats": {
+   "^Livery$": {
+    "size": 2048,
+    "sub": "Enamel"
+   },
+   "^Rubber$": {
+    "size": 2048,
+    "sub": "Body"
+   }
+  },
+  "badges": [
+   [
+    "front",
+    -0.09,
+    0.84,
+    0.09,
+    0.98
+   ]
+  ]
+ },
+ "PoliceVan": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 14000,
+  "tris1": 2600,
+  "label": "Police van",
+  "src": "swat-police-van/source/Sketchfab_2022_01_18_18_14_04.blend",
+  "length": 6.48,
+  "wheeltris": 1600,
+  "atlas": 2048,
+  "prep": "van.py",
+  "wheelcut": [
+   [
+    0.8,
+    -2.293,
+    0.388,
+    0.41,
+    0.46
+   ],
+   [
+    -0.8,
+    -2.293,
+    0.388,
+    0.41,
+    0.46
+   ],
+   [
+    0.8,
+    1.169,
+    0.388,
+    0.41,
+    0.46
+   ],
+   [
+    -0.8,
+    1.169,
+    0.388,
+    0.41,
+    0.46
+   ]
+  ],
+  "drop": "^Swat",
+  "mats": {
+   "^Main Body$": {
+    "img": "Swat_Van_Main_Body_BaseColor.png",
+    "nrm": "Swat_Van_Main_Body_Normal.png",
+    "size": 1024,
+    "tint": [
+     0.55,
+     0.75,
+     1.35
+    ]
+   },
+   "^Larger Body Parts$": {
+    "img": "Swat_Van_Larger_Body_Parts_BaseColor.png",
+    "nrm": "Swat_Van_Larger_Body_Parts_Normal.png",
+    "size": 1024,
+    "tint": [
+     0.36,
+     0.36,
+     0.38
+    ]
+   },
+   "^Small Detail$": {
+    "img": "Swat_Van_Small_Detail_BaseColor.png",
+    "size": 512
+   },
+   "^Wheels$": {
+    "img": "Swat_Van_Wheels_BaseColor.png",
+    "nrm": "Swat_Van_Wheels_Normal.png",
+    "size": 512
+   },
+   "^Glass$": {
+    "col": [
+     0.03,
+     0.035,
+     0.04
+    ],
+    "sub": "Glass"
+   }
+  }
+ },
+ "Station": {
+  "kind": "prop",
+  "src": "police-station/source/Police station.zip_x/in/Source/PoliceStation_Mobile_2K.glb",
+  "prep": "thana.py",
+  "label": "Ghee Town Police Station",
+  "scale": 0.8,
+  "tris": 99999,
+  "tris1": 3000,
+  "atlas": 4096,
+  "tile": 512,
+  "smooth": 32,
+  "weld": 0.0002
+ },
+ "Arms": {
+  "kind": "prop",
+  "prep": "station.py",
+  "label": "Bhangaar & Sons",
+  "scale": 1,
+  "tris": 6000,
+  "tris1": 800,
+  "atlas": 1024,
+  "tile": 256,
+  "smooth": 35,
+  "weld": 0.0002
+ },
+ "GunShop": {
+  "kind": "prop",
+  "src": "gun-shop-schneiders-gun-shop/source/gunstore.fbx",
+  "prep": "gunshop.py",
+  "label": "Bhangaar & Sons",
+  "scale": 1,
+  "tris": 14000,
+  "tris1": 1400,
+  "atlas": 4096,
+  "tile": 1024,
+  "smooth": 35,
+  "weld": 0.0002,
+  "mats": {
+   "^gunStore$": {
+    "img": "gunStore.diff.png",
+    "nrm": "gunStore.Normal.png",
+    "size": 2048
+   },
+   "^air cond": {
+    "img": "air_conditioning.Diff.png",
+    "nrm": "air_conditioning.Normal.png",
+    "size": 512
+   },
+   "^eletricBox": {
+    "img": "eletricBox-Diff.png",
+    "size": 512
+   },
+   "^industrialDoor": {
+    "img": "industrialDoor-Diff.png",
+    "nrm": "industrialDoor-Normal.png",
+    "size": 1024
+   },
+   "^metalDoor": {
+    "img": "metalDoor.diff.png",
+    "nrm": "metalDoor.Normal.png",
+    "size": 1024
+   },
+   "^windows$": {
+    "img": "windows.Diff.png",
+    "nrm": "windows.Normal.png",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "^rusty": {
+    "col": [
+     0.27,
+     0.15,
+     0.09
+    ]
+   }
+  }
+ },
+ "GunRoom": {
+  "kind": "prop",
+  "src": "mafia-the-city-of-lost-heaven-vincenzos-armory/source/Model.rar_x/Model/Scene_low.obj",
+  "prep": "armory.py",
+  "label": "Gun room",
+  "scale": 0.01,
+  "tris": 40000,
+  "tris1": 300,
+  "atlas": 4096,
+  "tile": 1024,
+  "smooth": 40,
+  "weld": 0.0002,
+  "mats": {
+   "^Glass1$": {
+    "sub": "Glass",
+    "col": [
+     0.6,
+     0.68,
+     0.66
+    ]
+   },
+   "^Gridmat1$": {
+    "sub": "Leaf"
+   }
+  }
+ },
+ "Hospital": {
+  "kind": "prop",
+  "src": "hospital/source/Hospital.zip_x/Hospital.obj",
+  "prep": "hospital.py",
+  "label": "Ghee Town General Hospital",
+  "scale": 1,
+  "tris": 16000,
+  "tris1": 2600,
+  "atlas": 1024,
+  "tile": 256,
+  "smooth": 30,
+  "weld": 0.0002
+ },
+ "Mango": {
+  "kind": "prop",
+  "src": "tree/source/tree.7z_x/JASMIM+MANGA.obj",
+  "tall": 7,
+  "tris": 99999,
+  "tris1": 2600,
+  "atlas": 512,
+  "tile": 256,
+  "mats": {
+   "^_40$": {
+    "img": "_40.png",
+    "sub": "Leaf",
+    "size": 256
+   },
+   "Bark": {
+    "img": "_Vegetation_Bark_Maple_1.jpg",
+    "size": 256,
+    "tint": [
+     1.0,
+     0.72,
+     0.62
+    ]
+   },
+   "formica": {
+    "col": [
+     0.24,
+     0.17,
+     0.12
+    ]
+   }
+  },
+  "cards": [
+   [
+    0.72,
+    1600
+   ],
+   [
+    0.2,
+    260
+   ]
+  ]
+ },
+ "Bins": {
+  "kind": "prop",
+  "src": "garbage-bin/source/garbage_scene.fbx",
+  "tall": 1.42,
+  "tris": 5700,
+  "tris1": 900,
+  "atlas": 1024,
+  "mats": {
+   "^garbage": {
+    "img": "garbage_scene_garbage_BaseColor.png",
+    "nrm": "garbage_scene_garbage_Normal.png",
+    "size": 512
+   },
+   "^compost": {
+    "img": "compostBin_BaseColor.png",
+    "nrm": "compostBin_Normal.png",
+    "size": 512
+   },
+   "^recycle": {
+    "img": "RecycleBin_BaseColor.png",
+    "nrm": "RecycleBin_Normal.png",
+    "size": 512
+   }
+  }
+ },
+ "Bags": {
+  "kind": "prop",
+  "src": "garbage-bags/source/garbagebags.fbx",
+  "scale": 0.62,
+  "tris": 606,
+  "tris1": 300,
+  "atlas": 512,
+  "mats": {
+   "^garbagebags": {
+    "img": "garbagebagsColor.png",
+    "nrm": "garbagebagsNormal.png",
+    "size": 512,
+    "tint": [
+     1.5,
+     1.5,
+     1.55
+    ]
+   }
+  }
+ },
+ "Skip": {
+  "kind": "prop",
+  "src": "garbage-container-20mb/source/Garbage container.fbx",
+  "length": 4.3,
+  "tris": 6000,
+  "tris1": 900,
+  "atlas": 2048,
+  "mats": {
+   "^01$": {
+    "img": "01_BaseColor.png",
+    "nrm": "01_Normal.png",
+    "size": 512
+   },
+   "^02$": {
+    "img": "02_BaseColor.png",
+    "nrm": "02_Normal.png",
+    "size": 1024
+   },
+   "^03$": {
+    "img": "03_BaseColor.png",
+    "nrm": "03_Normal.png",
+    "size": 1024
+   },
+   "^04$": {
+    "img": "04_BaseColor.png",
+    "nrm": "04_Normal.png",
+    "size": 512
+   }
+  }
+ },
+ "Phone": {
+  "kind": "prop",
+  "src": "low-poly-mobile-phone/source/Mobile Phone.fbx",
+  "prep": "props.py",
+  "tall": 0.158,
+  "tris": 1900,
+  "tris1": 300,
+  "atlas": 256,
+  "smooth": 40,
+  "weld": 1e-05
+ },
+ "Headphone": {
+  "kind": "prop",
+  "src": "photons-optimized-headphone/source/Headphones remake.glb",
+  "drop": "Icosphere",
+  "scale": 1,
+  "tris": 5000,
+  "tris1": 700,
+  "atlas": 1024,
+  "weld": 1e-05,
+  "smooth": 50
+ },
+ "Kite": {
+  "kind": "animal",
+  "src": "bird-in-flight/source/eagle001.blend",
+  "prep": "props.py",
+  "span": 1.45,
+  "tris": 600,
+  "tris1": 120,
+  "atlas": 64,
+  "wings": [
+   0.1,
+   26,
+   2
+  ],
+  "label": "Kite"
+ },
+ "Crow": {
+  "kind": "animal",
+  "src": "bird-crow/source/fullanimabird.fbx",
+  "clips": {
+   "stand": {
+    "at": [
+     300,
+     164,
+     190,
+     214
+    ],
+    "stand": 1
+   },
+   "fly": {
+    "at": [
+     7,
+     7.75,
+     8.5,
+     9.25,
+     10,
+     10.75,
+     11.5,
+     12.25
+    ]
+   },
+   "glide": {
+    "at": [
+     55
+    ]
+   }
+  },
+  "rootbone": "Chest_M",
+  "turn": -90,
+  "scale": 0.0165,
+  "tris": 1300,
+  "tris1": 260,
+  "atlas": 1024,
+  "label": "Crow",
+  "mats": {
+   "Body": {
+    "img": "Bird01_V01_C.png",
+    "nrm": "Bird01_V01_N.png",
+    "size": 512
+   },
+   "Feather": {
+    "img": "Bird01_Feather_V01_C.png",
+    "nrm": "Bird01_Feather_V01_N.png",
+    "size": 512
+   }
+  }
+ },
+ "CowBrown": {
+  "kind": "animal",
+  "src": "cow_-1-/source/60e9e15710fe4b5a85c384375b9f9a13.zip_x/cow/cow.obj",
+  "tall": 1.48,
+  "hip": 0.47,
+  "tris": 3000,
+  "tris1": 600,
+  "graze": 52,
+  "stride": 1.15,
+  "label": "Cow",
+  "mats": {
+   ".": {
+    "img": "Cow_tornado_cow_material_BaseColor.png",
+    "nrm": "Cow_tornado_cow_material_Normal.png",
+    "size": 1024
+   }
+  },
+  "sit": 1
+ },
+ "CowBlack": {
+  "kind": "animal",
+  "src": "cow/source/10132-\u7eb9\u7406.glb",
+  "turn": 45,
+  "tall": 1.55,
+  "hip": 0.45,
+  "tris": 3400,
+  "tris1": 600,
+  "stride": 1.15,
+  "swing": 13,
+  "label": "Cow",
+  "sit": 1
+ },
+ "Dog": {
+  "kind": "animal",
+  "src": "dog/source/animal  10.glb",
+  "tall": 0.62,
+  "hip": 0.47,
+  "tris": 2400,
+  "tris1": 420,
+  "stride": 0.62,
+  "swing": 21,
+  "label": "Dog"
+ },
+ "Puppy": {
+  "kind": "animal",
+  "src": "dog-puppy/source/dog puppy.glb",
+  "drop": "Icosphere",
+  "tall": 0.33,
+  "hip": 0.46,
+  "tris": 1900,
+  "tris1": 350,
+  "stride": 0.3,
+  "swing": 22,
+  "label": "Puppy"
+ },
+ "Cat": {
+  "kind": "animal",
+  "src": "bicolor-cat/source/bicolor Cat.glb",
+  "drop": "Icosphere",
+  "tall": 0.31,
+  "hip": 0.5,
+  "tris": 2000,
+  "tris1": 360,
+  "stride": 0.36,
+  "swing": 20,
+  "label": "Cat"
+ },
+ "Ola": {
+  "kind": "vehicle",
+  "src": "ola-electric-activa/source/ola activa.fbx",
+  "label": "Electric scooter",
+  "length": 1.86,
+  "two": true,
+  "wheel": "^Object00[34]",
+  "hollow": true,
+  "tris": 14000,
+  "tris1": 2200,
+  "wheeltris": 1500,
+  "atlas": 1024,
+  "mats": {
+   "^Base": {
+    "sub": "Paint",
+    "col": [
+     0.62,
+     0.64,
+     0.66
+    ]
+   },
+   "^Second": {
+    "col": [
+     0.055,
+     0.055,
+     0.06
+    ]
+   },
+   "Material #8$": {
+    "col": [
+     0.06,
+     0.06,
+     0.065
+    ]
+   },
+   "Material #9$": {
+    "img": "ola.png",
+    "size": 256
+   },
+   "Material #15$": {
+    "img": "headlight.png",
+    "size": 256
+   },
+   "Material #19$": {
+    "col": [
+     0.07,
+     0.07,
+     0.075
+    ]
+   },
+   "Material #20$": {
+    "col": [
+     0.65,
+     0.04,
+     0.03
+    ]
+   },
+   "Material #(21|277)$": {
+    "col": [
+     0.3,
+     0.31,
+     0.32
+    ]
+   }
+  },
+  "wheelweld": 0.006
+ },
+ "Vespa": {
+  "kind": "vehicle",
+  "src": "scooter-vespa/source/Scooter Vespa.fbx",
+  "label": "Scooter",
+  "length": 1.78,
+  "two": true,
+  "tris": 3000,
+  "tris1": 900,
+  "wheeltris": 700,
+  "atlas": 1024,
+  "mats": {
+   ".": {
+    "img": "Scooter_Vespa.png",
+    "nrm": "Scooter_Vespa_N.png",
+    "size": 1024
+   }
+  },
+  "wheelcut": [
+   [
+    0,
+    -0.66,
+    0.215,
+    0.225,
+    0.09
+   ],
+   [
+    0,
+    0.58,
+    0.215,
+    0.225,
+    0.09
+   ]
+  ],
+  "smooth": 45
+ },
+ "Track": {
+  "kind": "prop",
+  "src": "railway-track-train-route-railway-parts-rail/source/railroad_gav.fbx",
+  "turn": 90,
+  "scale": 1,
+  "tris": 2600,
+  "tris1": 260,
+  "atlas": 512,
+  "mats": {
+   ".": {
+    "img": "railroad_gav_railroad_gav_BaseColor.png",
+    "nrm": "railroad_gav_railroad_gav_Normal.png",
+    "size": 512
+   }
+  }
+ },
+ "Coach": {
+  "kind": "prop",
+  "src": "exquisite-3d-indian-lhb-train-model/source/LHB-raj.blend",
+  "length": 24,
+  "tris": 11000,
+  "tris1": 1500,
+  "atlas": 256,
+  "smooth": 30,
+  "mats": {
+   "^white": {
+    "col": [
+     0.7,
+     0.71,
+     0.7
+    ]
+   },
+   "^red": {
+    "col": [
+     0.62,
+     0.075,
+     0.06
+    ]
+   },
+   "^base": {
+    "col": [
+     0.07,
+     0.07,
+     0.08
+    ]
+   },
+   "^Material": {
+    "col": [
+     0.16,
+     0.155,
+     0.15
+    ]
+   },
+   "^wheel": {
+    "col": [
+     0.24,
+     0.22,
+     0.21
+    ]
+   },
+   "^yel": {
+    "col": [
+     0.8,
+     0.62,
+     0.06
+    ]
+   }
+  }
+ },
+ "Loco": {
+  "kind": "prop",
+  "src": "wap-4-indian-electric-engine-locomotive/source/ElecEngine.rar_x/ElecEngine.obj",
+  "length": 18.8,
+  "hollow": true,
+  "tris": 16000,
+  "tris1": 2200,
+  "atlas": 1024,
+  "smooth": 32,
+  "mats": {
+   "maya:lambert1SG$": {
+    "img": "ElecEngineDirt.tga.png",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "lambert5SG": {
+    "img": "ElecEngineDirt.tga.png",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "lambert2SG": {
+    "col": [
+     0.36,
+     0.16,
+     0.11
+    ],
+    "sub": "Body"
+   },
+   "^lambert3SG": {
+    "sub": "Glass",
+    "col": [
+     0.05,
+     0.07,
+     0.08
+    ]
+   }
+  }
+ },
+ "RailStation": {
+  "kind": "prop",
+  "src": "railway-station/source/railwayst.zip_x/railwayst.obj",
+  "prep": "railstation.py",
+  "label": "Dabba Junction",
+  "scale": 1,
+  "turn": 90,
+  "tris": 99999,
+  "tris1": 9000,
+  "atlas": 4096,
+  "tile": 512,
+  "smooth": 28,
+  "weld": 0.0002,
+  "cut": {
+   "^brick": 2.6,
+   "^floor": 3.0,
+   "^woodtia": 3.2,
+   "^ston$": 2.0
+  },
+  "mats": {
+   "^brick": {
+    "img": "xertbj1_4K_Albedo.jpg",
+    "size": 1024,
+    "tint": [
+     1.75,
+     1.5,
+     1.3
+    ],
+    "nrm": "xertbj1_2K_Normal.jpg"
+   },
+   "^floor": {
+    "img": "vedtaeu_4K_Albedo.jpg",
+    "size": 1024
+   },
+   "^woodtia": {
+    "img": "a_blackwater_Albedo.png",
+    "size": 1024
+   },
+   "^ston$": {
+    "img": "vhqoag2_4K_Albedo.jpg",
+    "size": 512
+   },
+   "^rust": {
+    "col": [
+     0.27,
+     0.17,
+     0.13
+    ]
+   },
+   "^stair": {
+    "col": [
+     0.34,
+     0.3,
+     0.27
+    ]
+   },
+   "^tiegui": {
+    "col": [
+     0.3,
+     0.21,
+     0.17
+    ]
+   },
+   "^wood_grain": {
+    "col": [
+     0.3,
+     0.21,
+     0.14
+    ]
+   }
+  }
+ },
+ "Toilet": {
+  "kind": "prop",
+  "src": "indian-community-cleanliness-complex/source/Community Cleanliness Complex.zip_x/model/model.dae",
+  "length": 7.4,
+  "tris": 9000,
+  "tris1": 900,
+  "atlas": 2048,
+  "tile": 1024,
+  "mats": {
+   "House1": {
+    "img": "House1_Base_Color.png",
+    "nrm": "House1_normal.png",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "tank": {
+    "img": "tank_Base_Color.png",
+    "size": 256,
+    "sub": "Body"
+   },
+   "bulb": {
+    "img": "Light bulb_albedo.jpeg",
+    "size": 128,
+    "sub": "Body"
+   }
+  }
+ },
+ "ThelaBare": {
+  "kind": "prop",
+  "src": "common-thela-gaadi/source/Thela_Gadi.fbx",
+  "prep": "props.py",
+  "scale": 1,
+  "tris": 6500,
+  "tris1": 1100,
+  "atlas": 1024
+ },
+ "ThelaFruit": {
+  "kind": "prop",
+  "src": "common-thela-gaadi/source/Thela_Gadi.fbx",
+  "prep": "props.py",
+  "scale": 1,
+  "tris": 7000,
+  "tris1": 1100,
+  "atlas": 1024,
+  "mats": {
+   "watermelon|cabbage|banana|potato|onion|pepper|zucchini": {
+    "size": 256
+   }
+  },
+  "smooth": 80
+ },
+ "ThelaVeg": {
+  "kind": "prop",
+  "src": "common-thela-gaadi/source/Thela_Gadi.fbx",
+  "prep": "props.py",
+  "scale": 1,
+  "tris": 7000,
+  "tris1": 1100,
+  "atlas": 1024,
+  "mats": {
+   "watermelon|cabbage|banana|potato|onion|pepper|zucchini": {
+    "size": 256
+   }
+  },
+  "smooth": 80
+ },
+ "ThelaFlowers": {
+  "kind": "prop",
+  "src": "common-thela-gaadi/source/Thela_Gadi.fbx",
+  "prep": "props.py",
+  "scale": 1,
+  "tris": 11500,
+  "tris1": 2000,
+  "atlas": 1024
+ },
+ "ThelaSacks": {
+  "kind": "prop",
+  "src": "common-thela-gaadi/source/Thela_Gadi.fbx",
+  "prep": "props.py",
+  "scale": 1,
+  "tris": 9000,
+  "tris1": 2000,
+  "atlas": 1024
+ },
+ "Divider": {
+  "kind": "prop",
+  "src": "road-divider-indian-version/source/Road Divider Indian Version.rar_x/Road Divider Indian Version/Road divider Indian Version.fbx",
+  "prep": "props.py",
+  "scale": 0.235,
+  "turn": 90,
+  "tris": 1300,
+  "tris1": 260,
+  "atlas": 1024
+ },
+ "DividerEnd": {
+  "kind": "prop",
+  "src": "road-divider-indian-version/source/Road Divider Indian Version.rar_x/Road Divider Indian Version/Road divider Indian Version.fbx",
+  "prep": "props.py",
+  "scale": 0.235,
+  "tris": 300,
+  "tris1": 120,
+  "atlas": 1024
+ },
+ "FootBridge": {
+  "kind": "prop",
+  "src": "metal-bridge/source/environment.fbx",
+  "drop": "^Plane|^Sphere",
+  "scale": 0.76,
+  "tris": 99999,
+  "tris1": 2600,
+  "atlas": 2048,
+  "tile": 512,
+  "cut": {
+   "^Material$|^Material.0": 1.6
+  },
+  "smooth": 30
+ },
+ "IceCream": {
+  "kind": "prop",
+  "src": "ice-cream-thela/source/model.zip_x/model/model.dae",
+  "tall": 2.35,
+  "tris": 2000,
+  "tris1": 300,
+  "atlas": 1024,
+  "tile": 1024,
+  "mats": {
+   "^Base": {
+    "img": "Base_albedo.jpeg",
+    "nrm": "Base_normal.png",
+    "size": 1024,
+    "sub": "Body"
+   }
+  }
+ },
+ "SatDish": {
+  "kind": "prop",
+  "src": "rusty-house-satellite-dish/source/model.zip_x/model/model.dae",
+  "tall": 1.15,
+  "tris": 1700,
+  "tris1": 260,
+  "atlas": 512,
+  "mats": {
+   ".": {
+    "img": "Checker_albedo.jpeg",
+    "nrm": "Checker_normal.png",
+    "two": true,
+    "sub": "Body",
+    "size": 512
+   }
+  }
+ },
+ "Lumpia": {
+  "kind": "prop",
+  "src": "gerobak-lumpia/source/gerobakso.fbx",
+  "tall": 2.2,
+  "tris": 9000,
+  "tris1": 1500,
+  "atlas": 2048,
+  "drop": "ground|plane",
+  "mats": {
+   "spoke": {
+    "col": [
+     0.35,
+     0.33,
+     0.31
+    ]
+   }
+  }
+ },
+ "HutBig": {
+  "kind": "prop",
+  "src": "slum-area-village-lowpoly/source/__Geometry (1).fbx",
+  "prep": "props.py",
+  "scale": 0.52,
+  "tris": 4200,
+  "tris1": 700,
+  "atlas": 2048,
+  "tile": 1024,
+  "smooth": 30
+ },
+ "HutWood": {
+  "kind": "prop",
+  "src": "slum-area-village-lowpoly/source/__Geometry (1).fbx",
+  "prep": "props.py",
+  "scale": 0.52,
+  "tris": 4200,
+  "tris1": 700,
+  "atlas": 2048,
+  "tile": 1024,
+  "smooth": 30
+ },
+ "HutCorner": {
+  "kind": "prop",
+  "src": "slum-area-village-lowpoly/source/__Geometry (1).fbx",
+  "prep": "props.py",
+  "scale": 0.52,
+  "tris": 4200,
+  "tris1": 700,
+  "atlas": 2048,
+  "tile": 1024,
+  "smooth": 30
+ },
+ "HutRoom": {
+  "kind": "prop",
+  "src": "slum-area-village-lowpoly/source/__Geometry (1).fbx",
+  "prep": "props.py",
+  "scale": 0.52,
+  "tris": 4200,
+  "tris1": 700,
+  "atlas": 2048,
+  "tile": 1024,
+  "smooth": 30
+ },
+ "HutLong": {
+  "kind": "prop",
+  "src": "slum-area-village-lowpoly/source/__Geometry (1).fbx",
+  "prep": "props.py",
+  "scale": 0.52,
+  "tris": 4200,
+  "tris1": 700,
+  "atlas": 2048,
+  "tile": 1024,
+  "smooth": 30
+ },
+ "SlumA": {
+  "kind": "prop",
+  "src": "slum/source/slum.zip_x/slum.obj",
+  "prep": "props.py",
+  "scale": 0.042,
+  "tris": 2200,
+  "tris1": 500,
+  "atlas": 1024,
+  "tile": 512,
+  "smooth": 30,
+  "mats": {
+   "aiStandard4SG$": {
+    "img": "LAYER1.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard6SG$": {
+    "img": "LAYER2.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard9SG$": {
+    "img": "LAYER4.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard11SG$": {
+    "img": "LAYER5.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard12SG$": {
+    "img": "LAYER3.jpg",
+    "size": 256,
+    "sub": "Body"
+   },
+   "aiStandard13SG$": {
+    "img": "GROUND.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard16SG$": {
+    "img": "LAYER3.jpg",
+    "size": 256,
+    "sub": "Body"
+   }
+  }
+ },
+ "SlumB": {
+  "kind": "prop",
+  "src": "slum/source/slum.zip_x/slum.obj",
+  "prep": "props.py",
+  "scale": 0.05,
+  "tris": 2200,
+  "tris1": 500,
+  "atlas": 1024,
+  "tile": 512,
+  "smooth": 30,
+  "mats": {
+   "aiStandard4SG$": {
+    "img": "LAYER1.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard6SG$": {
+    "img": "LAYER2.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard9SG$": {
+    "img": "LAYER4.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard11SG$": {
+    "img": "LAYER5.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard12SG$": {
+    "img": "LAYER3.jpg",
+    "size": 256,
+    "sub": "Body"
+   },
+   "aiStandard13SG$": {
+    "img": "GROUND.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard16SG$": {
+    "img": "LAYER3.jpg",
+    "size": 256,
+    "sub": "Body"
+   }
+  }
+ },
+ "SlumC": {
+  "kind": "prop",
+  "src": "slum/source/slum.zip_x/slum.obj",
+  "prep": "props.py",
+  "scale": 0.058,
+  "tris": 2200,
+  "tris1": 500,
+  "atlas": 1024,
+  "tile": 512,
+  "smooth": 30,
+  "mats": {
+   "aiStandard4SG$": {
+    "img": "LAYER1.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard6SG$": {
+    "img": "LAYER2.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard9SG$": {
+    "img": "LAYER4.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard11SG$": {
+    "img": "LAYER5.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard12SG$": {
+    "img": "LAYER3.jpg",
+    "size": 256,
+    "sub": "Body"
+   },
+   "aiStandard13SG$": {
+    "img": "GROUND.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard16SG$": {
+    "img": "LAYER3.jpg",
+    "size": 256,
+    "sub": "Body"
+   }
+  }
+ },
+ "SlumD": {
+  "kind": "prop",
+  "src": "slum/source/slum.zip_x/slum.obj",
+  "prep": "props.py",
+  "scale": 0.055,
+  "tris": 2200,
+  "tris1": 500,
+  "atlas": 1024,
+  "tile": 512,
+  "smooth": 30,
+  "mats": {
+   "aiStandard4SG$": {
+    "img": "LAYER1.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard6SG$": {
+    "img": "LAYER2.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard9SG$": {
+    "img": "LAYER4.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard11SG$": {
+    "img": "LAYER5.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard12SG$": {
+    "img": "LAYER3.jpg",
+    "size": 256,
+    "sub": "Body"
+   },
+   "aiStandard13SG$": {
+    "img": "GROUND.jpg",
+    "size": 1024,
+    "sub": "Body"
+   },
+   "aiStandard16SG$": {
+    "img": "LAYER3.jpg",
+    "size": 256,
+    "sub": "Body"
+   }
+  }
+ },
+ "IronBench": {
+  "kind": "prop",
+  "src": "metal-park-bench/source/Iron_Park_Bench.fbx",
+  "scale": 0.8,
+  "tris": 1500,
+  "tris1": 260,
+  "atlas": 1024
+ },
+ "Thar": {
+  "kind": "vehicle",
+  "src": "mahindra-thar-roxx/source/mahindra-thar-roxx.zip_x/mahindra-thar-roxx.dae",
+  "label": "Thar",
+  "length": 4.43,
+  "turn": 90,
+  "hollow": true,
+  "tris": 19000,
+  "tris1": 3000,
+  "wheeltris": 3600,
+  "atlas": 512,
+  "wheelcut": [
+   [
+    0.763,
+    -1.575,
+    0.4025,
+    0.418,
+    0.17
+   ],
+   [
+    -0.763,
+    -1.575,
+    0.4025,
+    0.418,
+    0.17
+   ],
+   [
+    0.763,
+    1.254,
+    0.4025,
+    0.418,
+    0.17
+   ],
+   [
+    -0.763,
+    1.254,
+    0.4025,
+    0.418,
+    0.17
+   ]
+  ],
+  "mats": {
+   "Carpaint": {
+    "sub": "Paint"
+   },
+   "Tinted|Thin_Clear": {
+    "sub": "Glass",
+    "col": [
+     0.03,
+     0.035,
+     0.04
+    ]
+   },
+   "^Color_M07": {
+    "col": [
+     0.045,
+     0.045,
+     0.05
+    ]
+   },
+   "^material$": {
+    "col": [
+     0.82,
+     0.82,
+     0.8
+    ]
+   }
+  },
+  "join": true,
+  "drop": "logo",
+  "outward": true,
+  "lamps": 0.6,
+  "fit": "thar.py",
+  "wheelsplit": true,
+  "badges": [
+   [
+    "front",
+    -0.169,
+    1.016,
+    0.169,
+    1.093
+   ]
+  ],
+  "caps": [
+   [
+    "front",
+    -0.916,
+    1.29,
+    0.064,
+    0.026,
+    "Color_M08",
+    6
+   ],
+   [
+    "front",
+    0.916,
+    1.29,
+    0.064,
+    0.026,
+    "Color_M08",
+    6
+   ]
+  ]
+ },
+ "OrnateDoor": {
+  "kind": "prop",
+  "src": "ornate-wooden-door/source/LowpolyUVed.zip_x/LowpolyUVed.obj",
+  "tall": 2.9,
+  "tris": 5200,
+  "tris1": 700,
+  "atlas": 1024,
+  "mats": {
+   ".": {
+    "img": "LowpolyUVed_aiAmbientOcclusion1SG_BaseColo.png",
+    "size": 1024
+   }
+  }
+ },
+ "Ladder": {
+  "kind": "prop",
+  "src": "medieval_wooden-ladder/source/model.zip_x/model/model.dae",
+  "tall": 3.0,
+  "tris": 600,
+  "tris1": 120,
+  "atlas": 512
+ },
+ "WoodCart": {
+  "kind": "prop",
+  "src": "cart-wooden-18-mb/source/Wooden cart.fbx",
+  "length": 3.4,
+  "tris": 5000,
+  "tris1": 900,
+  "atlas": 1024,
+  "mats": {
+   "01": {
+    "img": "Wooden_cart_01_BaseColor.png",
+    "size": 512
+   },
+   "02": {
+    "img": "Wooden_cart_02_BaseColor.png",
+    "size": 512
+   }
+  },
+  "turn": 90
+ },
+ "BrickPile": {
+  "kind": "prop",
+  "src": "stacked-bricks-old-vintage/source/brpileC.zip_x/brpileC.fbx",
+  "tall": 1.25,
+  "tris": 3200,
+  "tris1": 500,
+  "atlas": 1024,
+  "tile": 1024
+ },
+ "CoffeeBags": {
+  "kind": "prop",
+  "src": "coffee-bag/source/coffe_bag.fbx",
+  "tall": 1.15,
+  "tris": 4200,
+  "tris1": 600,
+  "atlas": 1024,
+  "tile": 1024
+ },
+ "MangoTree": {
+  "kind": "prop",
+  "src": "mango-tree/source/tree3.fbx",
+  "tall": 8.2,
+  "tris": 99999,
+  "tris1": 2600,
+  "atlas": 1024,
+  "cards": [
+   [
+    0.12,
+    2400
+   ],
+   [
+    0.022,
+    130
+   ]
+  ],
+  "mats": {
+   "Material.001": {
+    "img": "mango-leaf.png",
+    "sub": "Leaf",
+    "size": 512
+   }
+  }
+ },
+ "Jcb": {
+  "kind": "vehicle",
+  "src": "jcb-backhoe-loader/source/fbx.fbx",
+  "label": "JCB",
+  "length": 6.6,
+  "hollow": true,
+  "tris": 20000,
+  "tris1": 3000,
+  "wheeltris": 1500,
+  "atlas": 2048,
+  "wheelcut": [
+   [
+    0.707,
+    -1.267,
+    0.572,
+    0.4,
+    0.22
+   ],
+   [
+    -0.707,
+    -1.267,
+    0.572,
+    0.4,
+    0.22
+   ],
+   [
+    0.625,
+    0.695,
+    0.719,
+    0.56,
+    0.33
+   ],
+   [
+    -0.625,
+    0.695,
+    0.719,
+    0.56,
+    0.33
+   ]
+  ],
+  "mats": {
+   "116$": {
+    "img": "headalternate_aiStandardSurface116_BaseCol.png",
+    "size": 512
+   },
+   "121$": {
+    "img": "yellow_hinges_aiStandardSurface121_BaseCol.png",
+    "size": 256
+   },
+   "Surface37$": {
+    "img": "carbonfiberfront_aiStandardSurface37_BaseC.png",
+    "size": 512
+   },
+   "Surface54$": {
+    "img": "tyre2_defaultPolygonShader3_BaseColor.1001.png",
+    "size": 256
+   },
+   "Surface79$": {
+    "img": "interior_aiStandardSurface79_BaseColor.100.png",
+    "size": 256
+   },
+   "Surface80$": {
+    "img": "interior_defaultPolygonShader3_BaseColor.1.png",
+    "size": 256
+   },
+   "Surface88$": {
+    "img": "middle_defaultPolygonShader2_BaseColor.100.png",
+    "size": 1024
+   },
+   "Surface98$": {
+    "img": "mudgaurd_defaultPolygonShader2_BaseColor.1.png",
+    "size": 512
+   },
+   "Surface81$": {
+    "img": "1.png",
+    "size": 1024,
+    "patch": [
+     [
+      0.04094,
+      0.15862,
+      0.06555,
+      0.16617,
+      0.04094,
+      0.24262,
+      0.016,
+      0.2354
+     ],
+     [
+      0.053,
+      0.4018,
+      0.07712,
+      0.39425,
+      0.1037,
+      0.47037,
+      0.0804,
+      0.47858
+     ],
+     [
+      0.30911,
+      0.49312,
+      0.32355,
+      0.48788,
+      0.34586,
+      0.52882,
+      0.33248,
+      0.53617
+     ],
+     [
+      0.72318,
+      0.55858,
+      0.73657,
+      0.56435,
+      0.71609,
+      0.60845,
+      0.70192,
+      0.60137
+     ]
+    ]
+   },
+   "Surface133$": {
+    "sub": "Glass",
+    "col": [
+     0.05,
+     0.06,
+     0.07
+    ]
+   },
+   "lambert1$": {
+    "col": [
+     0.1,
+     0.1,
+     0.105
+    ]
+   }
+  }
+ },
+ "MiniTruck": {
+  "kind": "vehicle",
+  "src": "japanese-mini-truck/source/883ed8e9cc8a458cace90f03995b5acd.zip.zip_x/Mini_Truck.obj",
+  "label": "Chhota haathi",
+  "length": 3.6,
+  "tris": 15000,
+  "tris1": 2400,
+  "wheeltris": 900,
+  "atlas": 1024,
+  "wheelcut": [
+   [
+    0.654,
+    -1.06,
+    0.266,
+    0.272,
+    0.1
+   ],
+   [
+    -0.654,
+    -1.06,
+    0.266,
+    0.272,
+    0.1
+   ],
+   [
+    0.654,
+    1.055,
+    0.266,
+    0.272,
+    0.1
+   ],
+   [
+    -0.654,
+    1.055,
+    0.266,
+    0.272,
+    0.1
+   ]
+  ],
+  "mats": {
+   ".": {
+    "img": "v001_miniTruck_Color.tga.png",
+    "size": 1024
+   }
+  }
+ },
+ "Carry": {
+  "kind": "vehicle",
+  "src": "suzuki-carry-minivan/source/7.3ds",
+  "label": "Omni van",
+  "turn": 45,
+  "length": 3.37,
+  "wheel": "^(Rim|Tire|Steel Rim)",
+  "hollow": true,
+  "tris": 14000,
+  "tris1": 2500,
+  "wheeltris": 1500,
+  "atlas": 512,
+  "mats": {
+   "S Boya": {
+    "sub": "Paint"
+   },
+   "^Lights": {
+    "col": [
+     0.75,
+     0.76,
+     0.76
+    ]
+   },
+   "^Stop": {
+    "col": [
+     0.55,
+     0.04,
+     0.03
+    ]
+   },
+   "^Signal": {
+    "col": [
+     0.85,
+     0.42,
+     0.05
+    ]
+   },
+   "326": {
+    "sub": "Glass",
+    "col": [
+     0.05,
+     0.06,
+     0.07
+    ]
+   },
+   "^Chrome|^mirror": {
+    "col": [
+     0.55,
+     0.56,
+     0.58
+    ]
+   },
+   "^08": {
+    "col": [
+     0.2,
+     0.2,
+     0.22
+    ]
+   }
+  },
+  "straight": true,
+  "drop": "^Front Li|^S Logo",
+  "badges": [
+   [
+    "front",
+    -0.307,
+    0.866,
+    0.267,
+    0.99
+   ]
+  ]
+ },
+ "Neta": {
+  "kind": "person",
+  "src": "farmer-leder-old/source/Farmer Leder Old.fbx",
+  "donor": "indian-man-in-kurta-2/source/indian man in kurta (2)_x/avatar/model.fbx",
+  "drop": "Teeth|trans|gland",
+  "stride": 0.85,
+  "mats": {
+   "Material #25": {
+    "col": [
+     0.075,
+     0.08,
+     0.09
+    ]
+   },
+   "_Body_Mid": {
+    "img": "Krisok_Pangabi_color.jpg"
+   }
+  }
+ },
+ "Jersey": {
+  "kind": "person",
+  "src": "indian-male-character/source/91533eb9-955c-4bfd-bad4-888d76c417b6.glb",
+  "drop": "Icosphere"
+ },
+ "LongKurta": {
+  "kind": "person",
+  "src": "indian-male-character-1/source/Indian Male Character_x/Indian Male Character-Final.blend",
+  "fit": "people.py",
+  "drop": "^$",
+  "dropmat": "cornea|teeth|fur",
+  "stride": 0.85,
+  "hide": [
+   [
+    "^Pant",
+    0.44,
+    0.62
+   ],
+   [
+    "human_skin",
+    0.44,
+    0.62,
+    0.13
+   ]
+  ]
+ },
+ "PinkKurta": {
+  "kind": "person",
+  "src": "indian-man/source/indian man.fbx",
+  "fit": "people.py",
+  "dropmat": "Cornea|Eyelash",
+  "stride": 0.9,
+  "tris": 22000,
+  "mats": {
+   "RL_Hair": {
+    "sub": "Hair"
+   }
+  },
+  "hide": [
+   [
+    "Skin_(Body|Leg)",
+    0.12,
+    0.8
+   ],
+   [
+    "FABRIC_1",
+    0.46,
+    0.62
+   ]
+  ],
+  "share": {
+   "model_3": 3.2,
+   "Body": 0.8,
+   "Chanc": 0.5,
+   "Eye": 0.08,
+   "Hair": 0.6
+  }
+ },
+ "Nawaz": {
+  "kind": "person",
+  "src": "nawaz-sharif-3d-character-model/source/nawaz shareef.fbx",
+  "dropmat": "Cornea|Eyelash",
+  "tris": 16000,
+  "mats": {
+   "Transparency": {
+    "sub": "Hair"
+   }
+  },
+  "hide": [
+   [
+    "Skin_(Body|Leg)",
+    0.13,
+    0.6
+   ],
+   [
+    "Skin_Arm",
+    0.51,
+    0.8
+   ]
+  ]
+ },
+ "Alex": {
+  "kind": "person",
+  "src": "alex-texel-a-pose/source/129685209_x/model.fbx",
+  "fit": "people.py"
+ },
+ "SouthSaree": {
+  "kind": "person",
+  "src": "south-indian-women/source/SouthIndianWomen.fbx",
+  "fit": "people.py",
+  "female": true,
+  "stride": 0.55,
+  "height": 1.6,
+  "tris": 18000,
+  "drop": "Mouth|Eyelash",
+  "mats": {
+   "^Hair2": {
+    "img": "hair_d.png",
+    "sub": "Hair"
+   },
+   "^Hair$": {
+    "col": [
+     0.04,
+     0.03,
+     0.03
+    ],
+    "op": "Mia_HairB_O.png",
+    "sub": "Hair"
+   },
+   "^Skirt": {
+    "img": "Legs_03_D.png"
+   },
+   "^Blouse": {
+    "img": "Top_D.png"
+   },
+   "^Head": {
+    "img": "Head_D.png"
+   },
+   "^Arms": {
+    "img": "arms-color.png"
+   },
+   "^Legs": {
+    "img": "Legs_D.png"
+   },
+   "^Eyes": {
+    "img": "Eye_D-re_-_Copy.png"
+   },
+   "^Flower": {
+    "img": "Flower_D.png",
+    "op": "Flower_A.png",
+    "sub": "Hair"
+   },
+   "^Kurta": {
+    "img": "Ellie_Kurta_D.png"
+   }
+  }
+ },
+ "SouthKurta": {
+  "kind": "person",
+  "src": "south-indian-women/source/SouthIndianWomen.fbx",
+  "fit": "people.py",
+  "female": true,
+  "stride": 0.6,
+  "height": 1.6,
+  "tris": 18000,
+  "drop": "Mouth|Eyelash",
+  "mats": {
+   "^Hair2": {
+    "img": "hair_d.png",
+    "sub": "Hair"
+   },
+   "^Hair$": {
+    "col": [
+     0.04,
+     0.03,
+     0.03
+    ],
+    "op": "Mia_HairB_O.png",
+    "sub": "Hair"
+   },
+   "^Skirt": {
+    "img": "Legs_03_D.png"
+   },
+   "^Blouse": {
+    "img": "Top_D.png"
+   },
+   "^Head": {
+    "img": "Head_D.png"
+   },
+   "^Arms": {
+    "img": "arms-color.png"
+   },
+   "^Legs": {
+    "img": "Legs_D.png"
+   },
+   "^Eyes": {
+    "img": "Eye_D-re_-_Copy.png"
+   },
+   "^Flower": {
+    "img": "Flower_D.png",
+    "op": "Flower_A.png",
+    "sub": "Hair"
+   },
+   "^Kurta": {
+    "img": "Ellie_Kurta_D.png"
+   }
+  }
+ },
+ "Dad": {
+  "kind": "person",
+  "src": "best-dad/source/BATYA_x/untitled2.fbx",
+  "drop": "Teeth",
+  "mats": {
+   "^glasses|Wolf3D_Glasses": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "ModiA": {
+  "kind": "person",
+  "src": "narendra-damodardas-modi/source/Narendra Damodardas Modi.fbx",
+  "stride": 0.85,
+  "tris": 15000,
+  "mats": {
+   "^glasses|Wolf3D_Glasses": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "ModiB": {
+  "kind": "person",
+  "src": "narendra-modi-prime-minister-of-india/source/Modi.fbx",
+  "fit": "people.py",
+  "stride": 0.85,
+  "height": 1.72,
+  "legs": true,
+  "mats": {
+   "^glasses|Wolf3D_Glasses": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "Coat": {
+  "kind": "person",
+  "src": "lady-in-coat/source/Lady in Coat_x/model/Lady in Coat.fbx",
+  "female": true,
+  "dropmat": "Cornea|Eyelash",
+  "tris": 16000,
+  "stride": 0.8,
+  "mats": {
+   "Transparency": {
+    "sub": "Hair"
+   }
+  }
+ },
+ "Acp": {
+  "kind": "person",
+  "src": "cid-acp-pradhuman-3d-model-free/source/acp_mod.fbx",
+  "tris": 15000
+ },
+ "Dzire": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 16000,
+  "tris1": 2600,
+  "wheeltris": 2400,
+  "lamps": 0.62,
+  "turn": 180,
+  "limit": 100,
+  "label": "Dzire",
+  "src": "2022-maruti-suzuki-swift-dzire/source/dzire_x/dzire/dzire.fbx",
+  "length": 3.99,
+  "wheel": "^wheel_rf(\\.00\\d)?$",
+  "drop": "^seats|^dashboard|speedometer|movsteer|radio",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   }
+  },
+  "badges": [
+   [
+    "front",
+    -0.079,
+    0.51,
+    0.084,
+    0.669
+   ],
+   [
+    "back",
+    -0.057,
+    1.003,
+    0.058,
+    1.114
+   ],
+   [
+    "back",
+    -0.58,
+    0.999,
+    -0.366,
+    1.063
+   ]
+  ],
+  "caps": [
+   [
+    "front",
+    0.0,
+    0.589,
+    0.08,
+    0.078,
+    [
+     0.07,
+     0.07,
+     0.075
+    ]
+   ]
+  ],
+  "hubs": [
+   0.033,
+   [
+    0.09,
+    0.09,
+    0.095
+   ]
+  ]
+ },
+ "Eeco": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 16000,
+  "tris1": 2600,
+  "wheeltris": 2400,
+  "lamps": 0.62,
+  "turn": 0,
+  "limit": 100,
+  "label": "Eeco",
+  "src": "2024-maruti-suzuki-eeco/source/eeco_x/eeco/eeco.fbx",
+  "length": 3.68,
+  "atlas": 512,
+  "wheelmat": "^tyre",
+  "drop": "EECO_IN_|MACH_BLACK",
+  "mats": {
+   "^body": {
+    "sub": "Paint"
+   },
+   "^(clear|realight)glass": {
+    "sub": "Glass"
+   },
+   "^chrome": {
+    "col": [
+     0.55,
+     0.56,
+     0.58
+    ]
+   },
+   "^tyre": {
+    "col": [
+     0.05,
+     0.05,
+     0.055
+    ]
+   },
+   "^rim": {
+    "col": [
+     0.52,
+     0.53,
+     0.55
+    ]
+   },
+   "^blackplastic|^bottomblack|honeycomb": {
+    "col": [
+     0.07,
+     0.07,
+     0.075
+    ]
+   },
+   "^grey": {
+    "col": [
+     0.3,
+     0.31,
+     0.32
+    ]
+   },
+   "^decals|^reardecal": {
+    "col": [
+     0.8,
+     0.8,
+     0.78
+    ]
+   },
+   "^red": {
+    "col": [
+     0.55,
+     0.03,
+     0.03
+    ]
+   },
+   "^(orange|indicator)": {
+    "col": [
+     0.85,
+     0.4,
+     0.05
+    ]
+   },
+   "^mirror": {
+    "col": [
+     0.6,
+     0.62,
+     0.64
+    ]
+   },
+   ".": {
+    "col": [
+     0.12,
+     0.12,
+     0.125
+    ]
+   }
+  },
+  "badges": [
+   [
+    "front",
+    -0.061,
+    0.737,
+    0.063,
+    0.853
+   ],
+   [
+    "back",
+    -0.057,
+    0.93,
+    0.05,
+    1.024
+   ],
+   [
+    "back",
+    -0.622,
+    0.921,
+    -0.447,
+    0.99
+   ]
+  ]
+ },
+ "Fortuner": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 16000,
+  "tris1": 2600,
+  "wheeltris": 2400,
+  "lamps": 0.62,
+  "turn": 180,
+  "limit": 100,
+  "label": "Fortuner",
+  "src": "2015-toyota-fortuner/source/fortuner_x/fortuner/fortuner.fbx",
+  "length": 4.7,
+  "wheel": "^wheel(\\.00\\d)?$",
+  "drop": "^Bancos|^Painel|^Interior|^Suspens",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   },
+   "^glass": {
+    "sub": "Glass"
+   },
+   "^Exterior.1": {
+    "col": [
+     0.42,
+     0.43,
+     0.45
+    ]
+   },
+   "^wheel.005": {
+    "col": [
+     0.5,
+     0.51,
+     0.53
+    ]
+   }
+  },
+  "prep": "fortuner.py",
+  "wheelsplit": true,
+  "badges": [
+   [
+    "front",
+    -0.101,
+    0.926,
+    0.101,
+    1.086
+   ],
+   [
+    "back",
+    -0.073,
+    1.157,
+    0.078,
+    1.265
+   ]
+  ],
+  "caps": [
+   [
+    "front",
+    0,
+    1.005,
+    0.092,
+    0.068,
+    [
+     0.07,
+     0.07,
+     0.075
+    ]
+   ]
+  ],
+  "hubs": [
+   0.036,
+   [
+    0.3,
+    0.31,
+    0.33
+   ]
+  ]
+ },
+ "WagonR": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 16000,
+  "tris1": 2600,
+  "wheeltris": 2400,
+  "lamps": 0.62,
+  "turn": 180,
+  "limit": 100,
+  "label": "WagonR",
+  "src": "2013-suzuki-wagonr/source/wagonr_x/india spec/wagonr.fbx",
+  "length": 3.6,
+  "wheel": "^wheel(\\.00\\d)?$",
+  "drop": "^interior|^steering",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   }
+  },
+  "badges": [
+   [
+    "front",
+    -0.069,
+    0.63,
+    0.064,
+    0.767
+   ],
+   [
+    "back",
+    -0.056,
+    1.033,
+    0.051,
+    1.131
+   ],
+   [
+    "back",
+    -0.514,
+    0.754,
+    -0.313,
+    0.853
+   ],
+   [
+    "back",
+    0.309,
+    0.746,
+    0.51,
+    0.823
+   ]
+  ],
+  "hubs": [
+   0.032,
+   [
+    0.62,
+    0.64,
+    0.65
+   ]
+  ]
+ },
+ "Ertiga": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 16000,
+  "tris1": 2600,
+  "wheeltris": 2400,
+  "lamps": 0.62,
+  "turn": 180,
+  "limit": 100,
+  "label": "Ertiga",
+  "src": "2022-suzuki-ertiga/source/ertiga_x/ertiga/ertiga22.fbx",
+  "length": 4.39,
+  "wheel": "^wheel_rf(\\.00\\d)?$",
+  "drop": "seats|dashboard|movsteer|_int0",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   }
+  },
+  "badges": [
+   [
+    "front",
+    -0.081,
+    0.661,
+    0.081,
+    0.815
+   ],
+   [
+    "back",
+    -0.068,
+    1.03,
+    0.064,
+    1.148
+   ],
+   [
+    "back",
+    -0.59,
+    0.841,
+    -0.366,
+    0.902
+   ],
+   [
+    "back",
+    0.393,
+    0.832,
+    0.573,
+    0.898
+   ]
+  ],
+  "caps": [
+   [
+    "back",
+    0,
+    1.089,
+    0.058,
+    0.058,
+    "^primary"
+   ]
+  ],
+  "hubs": [
+   0.034,
+   [
+    0.09,
+    0.09,
+    0.095
+   ]
+  ]
+ },
+ "Virtus": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 16000,
+  "tris1": 2600,
+  "wheeltris": 2600,
+  "lamps": 0.62,
+  "turn": 180,
+  "limit": 100,
+  "label": "Virtus GT",
+  "src": "2022-volkswagen-virtus-gt/source/virtus_x/virtus/virtus.fbx",
+  "length": 4.56,
+  "wheel": "^wheel",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   }
+  },
+  "wheelsplit": true,
+  "badges": [
+   [
+    "front",
+    -0.096,
+    0.613,
+    0.092,
+    0.797
+   ],
+   [
+    "front",
+    -0.422,
+    0.66,
+    -0.311,
+    0.729
+   ],
+   [
+    "back",
+    -0.062,
+    0.9,
+    0.062,
+    1.029
+   ],
+   [
+    "back",
+    -0.144,
+    0.651,
+    0.152,
+    0.716
+   ],
+   [
+    "back",
+    0.405,
+    0.651,
+    0.516,
+    0.716
+   ],
+   [
+    "left",
+    -1.109,
+    0.795,
+    -0.934,
+    0.888
+   ],
+   [
+    "right",
+    0.934,
+    0.795,
+    1.109,
+    0.888
+   ]
+  ],
+  "hubs": [
+   0.034,
+   [
+    0.09,
+    0.09,
+    0.095
+   ]
+  ]
+ },
+ "Maruti800": {
+  "kind": "vehicle",
+  "hollow": true,
+  "tris": 15000,
+  "tris1": 2600,
+  "label": "Maruti 800",
+  "src": "maruti-800-ac/source/Maruti 800 AC_x/Maruti 800 AC/Maruti 800 AC.fbx",
+  "length": 3.34,
+  "turn": 180,
+  "drop": "^Plane",
+  "mats": {
+   "^primary": {
+    "sub": "Paint"
+   }
+  },
+  "lamps": 0.62,
+  "wheeltris": 2400,
+  "wheelsFrom": "Alto",
+  "wheel": "^rim_rf",
+  "limit": 100,
+  "badges": [
+   [
+    "front",
+    -0.056,
+    0.561,
+    0.051,
+    0.656
+   ],
+   [
+    "back",
+    -0.433,
+    0.823,
+    -0.266,
+    0.891
+   ],
+   [
+    "back",
+    0.291,
+    0.823,
+    0.463,
+    0.891
+   ]
+  ]
+ },
+ "Litter0": {
+  "kind": "prop",
+  "src": "food-garbage/source/trash.glb",
+  "tris": 5000,
+  "tris1": 700,
+  "atlas": 1024,
+  "tile": 1024,
+  "smooth": 60,
+  "prep": "litter.py",
+  "seed": 0,
+  "pieces": 44,
+  "spread": [
+   1.25,
+   0.8
+  ],
+  "scale": 1
+ },
+ "Litter1": {
+  "kind": "prop",
+  "src": "food-garbage/source/trash.glb",
+  "tris": 3400,
+  "tris1": 500,
+  "atlas": 1024,
+  "tile": 1024,
+  "smooth": 60,
+  "prep": "litter.py",
+  "seed": 1,
+  "pieces": 28,
+  "spread": [
+   0.85,
+   0.65
+  ],
+  "scale": 1
+ },
+ "Litter2": {
+  "kind": "prop",
+  "src": "food-garbage/source/trash.glb",
+  "tris": 6000,
+  "tris1": 800,
+  "atlas": 1024,
+  "tile": 1024,
+  "smooth": 60,
+  "prep": "litter.py",
+  "seed": 2,
+  "pieces": 54,
+  "spread": [
+   1.55,
+   0.95
+  ],
+  "scale": 1
+ }
+}

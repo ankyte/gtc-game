@@ -1,0 +1,61 @@
+# Unity generated directories
+Library/
+Temp/
+Obj/
+obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# IDE & build artifacts
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Copyrighted radio songs (drop your own tracks into Assets/Resources/Audio/Radio/)
+Assets/Resources/Audio/Radio/*.ogg
+Assets/Resources/Audio/Radio/*.ogg.meta
+Assets/Resources/Audio/Radio/*.mp3
+Assets/Resources/Audio/Radio/*.mp3.meta
+Assets/Resources/Audio/Radio/*.wav
+Assets/Resources/Audio/Radio/*.wav.meta
+Assets/Resources/Audio/Radio/*.m4a
+Assets/Resources/Audio/Radio/*.m4a.meta
+Assets/Resources/Audio/Radio/*.flac
+Assets/Resources/Audio/Radio/*.flac.meta
+
+# Heavy intermediate asset-pipeline caches (baked outputs live in Assets/)
+ModelData/
+HeroData/
+GroundData/
+Map/export/
+Map/photos/
+Map/textures/
+Map/*.blend
+Map/*.blend1

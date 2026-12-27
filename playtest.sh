@@ -1,0 +1,10 @@
+#!/bin/bash
+# Runs the built app through its scripted playtest. Usage: ./playtest.sh [parts...]   parts: tour pace costs strain sights crash city guns police wake bike chase jack gangs story home sound radio core jobs looks roads models gait rail beasts phone plates public people town cinema swim fly menu hero zoom streets manners drivers life life2 grip keys
+export UNITY_USE_METAL_DISPLAY_LINK=0   # the beat of the screen only comes to windows that can be seen, and here three lie on top of each other
+cd "$(dirname "$0")"; O="$PWD/Logs/playtest"; mkdir -p "$O"; A="$PWD/Builds/Ghee Town Chronicles GTC.app/Contents/MacOS/Ghee Town Chronicles GTC"; P="${*:-crash city guns police wake bike chase jack gangs story home sound radio core jobs looks roads models gait rail beasts phone plates public people town cinema swim fly menu hero zoom streets manners drivers life life2 grip keys}"
+run() { rm -f "$O/log_$1.txt"; perl -e 'alarm shift; exec @ARGV' "${3:-125}" "$A" -autotest "$O" -part "$1" ${2:+-savefile "$2"} -screen-fullscreen 0 -screen-width 1440 -screen-height 900 -logFile "$O/player_$1.log" >/dev/null 2>&1; }
+[[ $P == *core* ]] && run core "" 250   # alone, so its frame times are honest
+[[ " $P " == *" pace "* ]] && UNITY_USE_METAL_DISPLAY_LINK=1 run pace "" 120; [[ " $P " == *" costs "* ]] && run costs "" 150; [[ " $P " == *" strain "* ]] && run strain "" 150   # alone as well
+n=0; for p in bench tour sights real real_stand real_jack real_fall real_drive real_door real_Alto real_Vespa crash city guns police wake bike chase jack gangs story home sound radio jobs looks roads models gait rail beasts phone plates public people town cinema swim fly menu hero zoom streets manners drivers life life2 grip; do [[ " $P " == *" $p "* ]] || continue; run $p "" 240 & (( ++n % 3 == 0 )) && wait; done; wait   # three at a time, so that they do not slow each other down
+[[ $P == *keys* ]] && { S="$O/test_save.json"; rm -f "$S"; run keys "$S" 75; run reload "$S" 60; } & wait   # two launches, to prove saving works
+for p in ${P/keys/keys reload}; do echo "== $p"; cat "$O/log_$p.txt"; done

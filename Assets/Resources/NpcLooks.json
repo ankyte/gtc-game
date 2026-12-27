@@ -1,0 +1,208 @@
+{
+ "about": "Every number that decides how people in the street look. Colours are sRGB hex. A wardrobe says which shirts and which trousers a kind of person wears; w = how often one is picked compared to the others in its list. match: the trousers are the ones closest in colour to the top, as in a suit.",
+ "skin": [
+  { "name": "Deep", "hex": "#4A2E20", "weight": 0.5 },
+  { "name": "Deep warm", "hex": "#5A3A28", "weight": 1.2 },
+  { "name": "Rich", "hex": "#704A34", "weight": 2 },
+  { "name": "Medium", "hex": "#875B40", "weight": 2.4 },
+  { "name": "Wheatish", "hex": "#9F6E4F", "weight": 2.2 },
+  { "name": "Wheatish light", "hex": "#B38260", "weight": 1.4 },
+  { "name": "Light", "hex": "#BC8C66", "weight": 0.5 },
+  { "name": "Light fair", "hex": "#C49772", "weight": 0.12 }
+ ],
+ "shoes": [
+  { "name": "Black", "hex": "#17171A", "weight": 1.6 },
+  { "name": "Dark grey", "hex": "#35373C", "weight": 1.0 },
+  { "name": "Brown", "hex": "#4A2F20", "weight": 1.2 },
+  { "name": "Muted white", "hex": "#BDBAB1", "weight": 0.7 }
+ ],
+ "hair": [
+  { "name": "Black", "hex": "#0B0A0B", "weight": 5.0 },
+  { "name": "Soft black", "hex": "#17130F", "weight": 3.0 },
+  { "name": "Dark brown", "hex": "#261810", "weight": 1.6 },
+  { "name": "Salt and pepper", "hex": "#5C5A58", "weight": 0.35 },
+  { "name": "Grey", "hex": "#9A9894", "weight": 0.15 }
+ ],
+ "greyFrom": 3,
+ "greyBoostForOlder": 9,
+ "older": ["Kurta", "Farmer", "Scan", "Neta", "Dad"],
+ "shadeSpread": 0.14,
+ "keepClothes": ["Police", "Guard", "Officer", "Scan", "Neta", "Jersey", "Alex", "SouthSaree", "Coat", "Nawaz", "ModiA", "ModiB", "Acp"],
+ "keepSkin": ["Officer", "Scan", "Alex", "Nawaz", "ModiA", "ModiB", "Acp"],
+ "keepHair": ["Police", "Guard", "Officer", "Gangster", "Scan", "Alex", "Nawaz", "ModiA", "ModiB", "Acp"],
+ "height": { "min": 0.93, "max": 1.07 },
+ "builds": [
+  { "name": "Slim", "min": 0.93, "max": 0.97, "weight": 0.3 },
+  { "name": "Average", "min": 0.98, "max": 1.02, "weight": 0.45 },
+  { "name": "Broad", "min": 1.03, "max": 1.09, "weight": 0.25 }
+ ],
+ "head": { "min": 0.98, "max": 1.03 },
+ "history": 16,
+ "tops": [
+  { "name": "White", "hex": "#E6E5DF", "weight": 1 },
+  { "name": "Cream", "hex": "#D8CDB6", "weight": 1 },
+  { "name": "Sky", "hex": "#9FB6CC", "weight": 1 },
+  { "name": "Grey", "hex": "#ABAFB4", "weight": 1 },
+  { "name": "Navy", "hex": "#202C45", "weight": 1 },
+  { "name": "Charcoal", "hex": "#2D2F35", "weight": 1 },
+  { "name": "Black", "hex": "#17171A", "weight": 1 },
+  { "name": "Maroon", "hex": "#5C2329", "weight": 1 },
+  { "name": "Olive", "hex": "#575C40", "weight": 1 },
+  { "name": "Denim", "hex": "#466180", "weight": 1 },
+  { "name": "Brown", "hex": "#5B4535", "weight": 1 },
+  { "name": "Bottle", "hex": "#21483A", "weight": 1 },
+  { "name": "Rani", "hex": "#96305A", "weight": 1 },
+  { "name": "Royal", "hex": "#2E478C", "weight": 1 },
+  { "name": "Turmeric", "hex": "#B98A3A", "weight": 1 },
+  { "name": "Rust", "hex": "#9A4A30", "weight": 1 }
+ ],
+ "bottoms": [
+  { "name": "DarkDenim", "hex": "#2A3647", "weight": 1 },
+  { "name": "Denim", "hex": "#46586E", "weight": 1 },
+  { "name": "Black", "hex": "#18191C", "weight": 1 },
+  { "name": "Charcoal", "hex": "#313339", "weight": 1 },
+  { "name": "Grey", "hex": "#5D6167", "weight": 1 },
+  { "name": "Khaki", "hex": "#8D7C5D", "weight": 1 },
+  { "name": "Beige", "hex": "#AD9E81", "weight": 1 },
+  { "name": "Brown", "hex": "#4B3C30", "weight": 1 },
+  { "name": "Navy", "hex": "#1F2941", "weight": 1 },
+  { "name": "White", "hex": "#E0DDD3", "weight": 1 },
+  { "name": "Cream", "hex": "#CBC0A9", "weight": 1 },
+  { "name": "Faded", "hex": "#6F859D", "weight": 1 }
+ ],
+ "wardrobes": [
+  {
+   "name": "men",
+   "models": [],
+   "match": false,
+   "contrast": 0.07,
+   "tops": [
+    { "c": "White", "w": 15 },
+    { "c": "Sky", "w": 14 },
+    { "c": "Navy", "w": 11 },
+    { "c": "Grey", "w": 8 },
+    { "c": "Denim", "w": 8 },
+    { "c": "Cream", "w": 7 },
+    { "c": "Charcoal", "w": 7 },
+    { "c": "Black", "w": 6 },
+    { "c": "Maroon", "w": 6 },
+    { "c": "Olive", "w": 6 },
+    { "c": "Brown", "w": 4 },
+    { "c": "Bottle", "w": 4 }
+   ],
+   "bottoms": [
+    { "c": "DarkDenim", "w": 20 },
+    { "c": "Denim", "w": 16 },
+    { "c": "Black", "w": 15 },
+    { "c": "Charcoal", "w": 11 },
+    { "c": "Grey", "w": 8 },
+    { "c": "Khaki", "w": 7 },
+    { "c": "Navy", "w": 6 },
+    { "c": "Brown", "w": 5 },
+    { "c": "Beige", "w": 4 },
+    { "c": "Faded", "w": 4 }
+   ]
+  },
+  {
+   "name": "women",
+   "models": ["Modern", "Shorts", "SouthKurta"],
+   "match": false,
+   "contrast": 0.07,
+   "tops": [
+    { "c": "White", "w": 8 },
+    { "c": "Cream", "w": 6 },
+    { "c": "Maroon", "w": 8 },
+    { "c": "Rani", "w": 6 },
+    { "c": "Bottle", "w": 6 },
+    { "c": "Navy", "w": 7 },
+    { "c": "Royal", "w": 5 },
+    { "c": "Black", "w": 5 },
+    { "c": "Rust", "w": 5 },
+    { "c": "Turmeric", "w": 4 },
+    { "c": "Sky", "w": 6 }
+   ],
+   "bottoms": [
+    { "c": "DarkDenim", "w": 20 },
+    { "c": "Denim", "w": 14 },
+    { "c": "Black", "w": 15 },
+    { "c": "Charcoal", "w": 8 },
+    { "c": "Faded", "w": 5 },
+    { "c": "Navy", "w": 4 }
+   ]
+  },
+  {
+   "name": "kurta",
+   "models": ["Kurta", "Farmer", "LongKurta", "PinkKurta"],
+   "match": false,
+   "contrast": 0,
+   "tops": [
+    { "c": "White", "w": 10 },
+    { "c": "Cream", "w": 8 },
+    { "c": "Sky", "w": 3 },
+    { "c": "Grey", "w": 2 },
+    { "c": "Brown", "w": 1 },
+    { "c": "Maroon", "w": 1 }
+   ],
+   "bottoms": [
+    { "c": "White", "w": 9 },
+    { "c": "Cream", "w": 7 },
+    { "c": "Beige", "w": 2 }
+   ]
+  },
+  {
+   "name": "suit",
+   "models": [ "Suit" ],
+   "match": true,
+   "contrast": 0,
+   "tops": [
+    { "c": "Charcoal", "w": 8 },
+    { "c": "Navy", "w": 7 },
+    { "c": "Black", "w": 5 },
+    { "c": "Brown", "w": 2 }
+   ],
+   "bottoms": [
+    { "c": "Charcoal", "w": 1 },
+    { "c": "Navy", "w": 1 },
+    { "c": "Black", "w": 1 },
+    { "c": "Brown", "w": 1 }
+   ]
+  },
+  {
+   "name": "saree",
+   "models": [ "Saree" ],
+   "match": false,
+   "contrast": 0,
+   "tops": [
+    { "c": "Maroon", "w": 9 },
+    { "c": "Rani", "w": 8 },
+    { "c": "Bottle", "w": 8 },
+    { "c": "Royal", "w": 7 },
+    { "c": "Rust", "w": 7 },
+    { "c": "Turmeric", "w": 6 },
+    { "c": "Navy", "w": 4 },
+    { "c": "Cream", "w": 2 }
+   ],
+   "bottoms": [
+    { "c": "Black", "w": 1 }
+   ]
+  },
+  {
+   "name": "gang",
+   "models": [ "Gangster" ],
+   "match": false,
+   "contrast": 0,
+   "tops": [
+    { "c": "Black", "w": 8 },
+    { "c": "Maroon", "w": 5 },
+    { "c": "White", "w": 4 },
+    { "c": "Navy", "w": 4 },
+    { "c": "Charcoal", "w": 4 }
+   ],
+   "bottoms": [
+    { "c": "Black", "w": 8 },
+    { "c": "DarkDenim", "w": 7 },
+    { "c": "Charcoal", "w": 5 }
+   ]
+  }
+ ]
+}
